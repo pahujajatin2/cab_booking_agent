@@ -1,0 +1,29 @@
+# Secrets
+.env
+
+# Virtual environment
+cabbook/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+
+# Videos / large binary exports
+*.mp4
+
+# Auto-generated files (regenerated on each run)
+dashboard.html
+draft_email.txt
+bookings.json
+
+# Scratch / temp work
+scratch/
+
+# OS
+.DS_Store
+Thumbs.db
